@@ -67,7 +67,7 @@ export class ArtResolver {
 			case 'deleteSupplier':
 				return await executeDeleteSupplier.call(this.context, i);
 
-			// PRODUTOS
+			// PRODUCTS
 			case 'createProduct':
 				return await executeCreateProduct.call(this.context, i);
 			case 'getProduct':
