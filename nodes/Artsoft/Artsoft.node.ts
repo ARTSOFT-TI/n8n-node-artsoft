@@ -51,7 +51,7 @@ export class Artsoft implements INodeType {
 		properties: [
 			// ─── Resource selector ─────────────────────────────────────────────
 			{
-				displayName: 'Recurso',
+				displayName: 'Resource',
 				name: 'resource',
 				type: 'options',
 				noDataExpression: true,
@@ -68,7 +68,7 @@ export class Artsoft implements INodeType {
 
 			// ─── Operation selector (Customer) ─────────────────────────────────
 			{
-				displayName: 'Operação',
+				displayName: 'Operation',
 				name: 'operation',
 				type: 'options',
 				noDataExpression: true,
@@ -79,7 +79,7 @@ export class Artsoft implements INodeType {
 
 			// ─── Operation selector (Supplier) ─────────────────────────────
 			{
-				displayName: 'Operação',
+				displayName: 'Operation',
 				name: 'operation',
 				type: 'options',
 				noDataExpression: true,
@@ -95,7 +95,7 @@ export class Artsoft implements INodeType {
 
 			// ─── Operation selector (Product) ────────────────────────────────
 			{
-				displayName: 'Operação',
+				displayName: 'Operation',
 				name: 'operation',
 				type: 'options',
 				noDataExpression: true,
@@ -116,7 +116,7 @@ export class Artsoft implements INodeType {
 
 			// ─── Operation selector (Document) ──────────────────────────────
 			{
-				displayName: 'Operação',
+				displayName: 'Operation',
 				name: 'operation',
 				type: 'options',
 				noDataExpression: true,
@@ -132,7 +132,7 @@ export class Artsoft implements INodeType {
 
 			// ─── Operation selector (Workflow) ─────────────────────────────────
 			{
-				displayName: 'Operação',
+				displayName: 'Operation',
 				name: 'operation',
 				type: 'options',
 				noDataExpression: true,
@@ -148,7 +148,7 @@ export class Artsoft implements INodeType {
 
 			// ─── Operation selector (CRM Event) ──────────────────────────────
 			{
-				displayName: 'Operação',
+				displayName: 'Operation',
 				name: 'operation',
 				type: 'options',
 				noDataExpression: true,

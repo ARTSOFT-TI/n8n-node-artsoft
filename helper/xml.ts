@@ -417,9 +417,9 @@ export function buildXml(data: Record<string, unknown>): string {
 // ─── ARTSOFT helpers ──────────────────────────────────────────────────────────
 
 /**
- * Corrige strings que chegaram com bytes UTF-8 interpretados como Latin-1.
- * Tenta re-decodificar: converte a string (lida como latin1) de volta para UTF-8.
- * Se falhar ou o resultado for inválido, devolve a string original.
+ * Fixes strings whose UTF-8 bytes were interpreted as Latin-1.
+ * Re-decodes the string: converts it (read as latin1) back to UTF-8.
+ * Returns the original string if the conversion throws.
  */
 export function fixEncoding(str: string): string {
 	try {

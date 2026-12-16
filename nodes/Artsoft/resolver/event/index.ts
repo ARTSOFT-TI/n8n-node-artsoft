@@ -146,7 +146,7 @@ export async function executeUpdateEvent(
 }
 
 // ─── Add Message ──────────────────────────────────────────────────────────────
-// <event eventID='321318' contact='12'><message>nova mensagem</message></event>
+// <event eventID='321318' contact='12'><message>new message</message></event>
 
 export async function executeAddMessage(
 	this: IExecuteFunctions,

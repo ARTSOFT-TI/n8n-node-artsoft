@@ -226,17 +226,4 @@ export const workflowProperties: INodeProperties[] = [
 			},
 		],
 	},
-
-	// ══════════════════════════════════════════════════════════════════
-	// EXECUTE ACTION
-	// ══════════════════════════════════════════════════════════════════
-	// {
-	// 	displayName: 'ID da Ação',
-	// 	name: 'workflowActionId',
-	// 	type: 'string',
-	// 	required: true,
-	// 	default: '',
-	// 	displayOptions: { show: { resource: ['workflow'], operation: ['executeWorkflowAction'] } },
-	// 	description: 'ID da ação a executar no workflow',
-	// },
 ];
